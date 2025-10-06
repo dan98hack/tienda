@@ -1,0 +1,219 @@
+[
+  {
+    "id": 0,
+    "title": "Maceta de Girasol",
+    "description": "Hermoso ramo hecho a mano con flores de papel de colores.",
+    "price": 100,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M", "L"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 1,
+    "title": "Bouquet de Ternura ",
+    "description": "Caja decorada con técnicas de scrapbooking, ideal para regalos.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["M", "L"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 2,
+    "title": "Bouquet de Lirio Tulipanes y lavanda",
+    "description": "Pulsera colorida tejida con hilo resistente y detalles únicos.",
+    "price": 235,
+    "currencyFormat": "$",
+    "availableSizes": ["S"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 3,
+    "title": "Arreglo Sunflower",
+    "description": "Florero pintado a mano con motivos florales.",
+    "price": 175,
+    "currencyFormat": "$",
+    "availableSizes": ["M", "L"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 4,
+    "title": "Maceta de Gerbera",
+    "description": "Cuadro decorativo con técnicas mixtas de manualidades.",
+    "price": 100,
+    "currencyFormat": "$",
+    "availableSizes": ["L"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 5,
+    "title": "Bouquet de Lirio Tulipanes y Pluma de Gerbera",
+    "description": "Collar hecho a mano con cuentas y dijes únicos.",
+    "price": 280,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 6,
+    "title": "Bouquet Love",
+    "description": "Aretes modelados en arcilla polimérica, muy ligeros.",
+    "price": 450,
+    "currencyFormat": "$",
+    "availableSizes": ["S"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 7,
+    "title": "Maceta de Tulipan",
+    "description": "Libreta decorada con papel y stickers artesanales.",
+    "price": 100,
+    "currencyFormat": "$",
+    "availableSizes": ["M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 8,
+    "title": "Bouquet Romantic",
+    "description": "Bolso de tela pintado a mano con diseños originales.",
+    "price": 360,
+    "currencyFormat": "$",
+    "availableSizes": ["L"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 9,
+    "title": "Bouquet Encanto",
+    "description": "Marco decorado con flores y detalles de manualidades.",
+    "price": 280,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 10,
+    "title": "Bouquet Fantasia",
+    "description": "Llavero hecho a mano con nombre y colores a elegir.",
+    "price": 380,
+    "currencyFormat": "$",
+    "availableSizes": ["S"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 11,
+    "title": "Girasol Individual",
+    "description": "Cojín bordado con motivos florales y colores vivos.",
+    "price": 125,
+    "currencyFormat": "$",
+    "availableSizes": ["M", "L"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 12,
+    "title": "Tulipan Individual con Dulces",
+    "description": "Taza de cerámica pintada con diseños únicos.",
+    "price": 65,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 13,
+    "title": "Yellow Bouquet",
+    "description": "Porta retrato decorado con técnicas de decoupage.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 14,
+    "title": "Bouquet Amanecer",
+    "description": "Estuche de tela decorado con bordados y aplicaciones.",
+    "price": 235,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 15,
+    "title": "Ramo Variado",
+    "description": "Pulsera hecha con cuentas de colores y dijes.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["S"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 16,
+    "title": "Bouquet Diverso en tonos variados ",
+    "description": "Flor decorativa hecha con fieltro y detalles bordados.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 17,
+    "title": "Tulipan Individual",
+    "description": "Cuaderno hecho a mano con papel reciclado y decoraciones.",
+    "price": 55,
+    "currencyFormat": "$",
+    "availableSizes": ["M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 18,
+    "title": "Bouquet de Lirios",
+    "description": "Bolsa de tela ecológica decorada con pintura textil.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["L"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 19,
+    "title": "Maceta de Gerbera",
+    "description": "Collar hecho con piezas de madera pintadas a mano.",
+    "price": 100,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 21,
+    "title": "Bouquet de Lirio, Amapolas y Tulipanes",
+    "description": "Porta lápices decorado con técnicas de manualidades.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 22,
+    "title": "Macetita Cute",
+    "description": "Florero de vidrio decorado con pintura especial.",
+    "price": 100,
+    "currencyFormat": "$",
+    "availableSizes": ["L"],
+    "isFreeShipping": true
+  },
+  {
+    "id": 23,
+    "title": "Bouquet de Flores Diversas",
+    "description": "Pulsera tejida con técnica de macramé y colores vibrantes.",
+    "price": 180,
+    "currencyFormat": "$",
+    "availableSizes": ["S", "M"],
+    "isFreeShipping": false
+  },
+  {
+    "id": 24,
+    "title": "Bouquet Bratz",
+    "description": "Caja decorada a mano para regalos especiales.",
+    "price": 280                ,
+    "currencyFormat": "$",
+    "availableSizes": ["M", "L"],
+    "isFreeShipping": true
+  }
+]
+
